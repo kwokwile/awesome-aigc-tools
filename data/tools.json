@@ -491,5 +491,22 @@
       "Agent",
       "Deploy"
     ]
+  },
+  {
+    "repo": "AceDataCloud/SeedreamMCP",
+    "category": "Image",
+    "stars": 4,
+    "language": "Python",
+    "license": "MIT",
+    "updatedAt": "2026-12-15T04:19:56Z",
+    "url": "https://github.com/AceDataCloud/SeedreamMCP",
+    "homepage": "",
+    "descriptionZh": "通过 MCP 从扁平图像取回带位置的图层和带样式的文字，供后续编辑。需要配置凭证，图像处理按量计费。",
+    "descriptionEn": "MCP connector that recovers positioned layers and styled text from a flattened image using a metered hosted API.",
+    "bestFor": [
+      "Layer recovery",
+      "MCP",
+      "Image editing"
+    ]
   }
 ]
