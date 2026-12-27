@@ -2,10 +2,10 @@
   {
     "repo": "Comfy-Org/ComfyUI",
     "category": "Image",
-    "stars": 153099,
+    "stars": 153310,
     "language": "Python",
     "license": "GPL-3.0",
-    "updatedAt": "2026-12-26T09:37:39Z",
+    "updatedAt": "2026-12-27T09:32:26Z",
     "url": "https://github.com/Comfy-Org/ComfyUI",
     "homepage": "https://www.comfy.org/",
     "descriptionZh": "节点式扩散模型工作流，适合搭建可复用、可精细控制的生图流水线。",
@@ -19,7 +19,7 @@
   {
     "repo": "AUTOMATIC1111/stable-diffusion-webui",
     "category": "Image",
-    "stars": 165519,
+    "stars": 165533,
     "language": "Python",
     "license": "AGPL-3.0",
     "updatedAt": "2026-03-02T07:00:53Z",
@@ -36,10 +36,10 @@
   {
     "repo": "invoke-ai/InvokeAI",
     "category": "Image",
-    "stars": 29486,
+    "stars": 29508,
     "language": "Python",
     "license": "Apache-2.0",
-    "updatedAt": "2026-12-26T02:35:25Z",
+    "updatedAt": "2026-12-27T08:23:45Z",
     "url": "https://github.com/invoke-ai/InvokeAI",
     "homepage": "https://invoke.ai",
     "descriptionZh": "面向专业创作流程的生成引擎，兼顾画布、资产管理和工作流。",
@@ -53,7 +53,7 @@
   {
     "repo": "lllyasviel/Fooocus",
     "category": "Image",
-    "stars": 54155,
+    "stars": 54165,
     "language": "Python",
     "license": "GPL-3.0",
     "updatedAt": "2025-12-01T19:17:07Z",
@@ -70,7 +70,7 @@
   {
     "repo": "huggingface/diffusers",
     "category": "Image",
-    "stars": 35194,
+    "stars": 35200,
     "language": "Python",
     "license": "Apache-2.0",
     "updatedAt": "2026-12-24T22:45:40Z",
@@ -87,7 +87,7 @@
   {
     "repo": "lllyasviel/ControlNet",
     "category": "Image",
-    "stars": 34215,
+    "stars": 34220,
     "language": "Python",
     "license": "Apache-2.0",
     "updatedAt": "2024-02-25T09:49:39Z",
@@ -104,7 +104,7 @@
   {
     "repo": "Wan-Video/Wan2.2",
     "category": "Video",
-    "stars": 20857,
+    "stars": 20942,
     "language": "Python",
     "license": "Apache-2.0",
     "updatedAt": "2026-09-21T06:16:22Z",
@@ -121,7 +121,7 @@
   {
     "repo": "Lightricks/LTX-Video",
     "category": "Video",
-    "stars": 11842,
+    "stars": 11856,
     "language": "Python",
     "license": "Apache-2.0",
     "updatedAt": "2026-11-02T19:25:43Z",
@@ -138,7 +138,7 @@
   {
     "repo": "Tencent-Hunyuan/HunyuanVideo",
     "category": "Video",
-    "stars": 12988,
+    "stars": 12990,
     "language": "Python",
     "license": "Custom",
     "updatedAt": "2026-10-08T08:57:37Z",
@@ -155,7 +155,7 @@
   {
     "repo": "zai-org/CogVideo",
     "category": "Video",
-    "stars": 13435,
+    "stars": 13436,
     "language": "Python",
     "license": "Apache-2.0",
     "updatedAt": "2025-11-04T11:19:04Z",
@@ -172,7 +172,7 @@
   {
     "repo": "hpcaitech/Open-Sora",
     "category": "Video",
-    "stars": 30016,
+    "stars": 30014,
     "language": "Python",
     "license": "Apache-2.0",
     "updatedAt": "2026-04-09T01:52:40Z",
@@ -189,7 +189,7 @@
   {
     "repo": "facebookresearch/audiocraft",
     "category": "Audio",
-    "stars": 24106,
+    "stars": 24113,
     "language": "Jupyter Notebook",
     "license": "MIT",
     "updatedAt": "2026-03-03T21:50:32Z",
@@ -206,7 +206,7 @@
   {
     "repo": "myshell-ai/OpenVoice",
     "category": "Audio",
-    "stars": 38491,
+    "stars": 38498,
     "language": "Python",
     "license": "MIT",
     "updatedAt": "2025-04-19T16:00:00Z",
@@ -223,7 +223,7 @@
   {
     "repo": "fishaudio/fish-speech",
     "category": "Audio",
-    "stars": 34356,
+    "stars": 34373,
     "language": "Python",
     "license": "Custom",
     "updatedAt": "2026-12-07T20:06:15Z",
@@ -257,7 +257,7 @@
   {
     "repo": "microsoft/TRELLIS",
     "category": "3D",
-    "stars": 14703,
+    "stars": 14711,
     "language": "Python",
     "license": "MIT",
     "updatedAt": "2026-10-27T05:03:08Z",
@@ -274,7 +274,7 @@
   {
     "repo": "Tencent-Hunyuan/Hunyuan3D-2",
     "category": "3D",
-    "stars": 16121,
+    "stars": 16154,
     "language": "Python",
     "license": "Custom",
     "updatedAt": "2025-10-28T09:58:12Z",
@@ -291,7 +291,7 @@
   {
     "repo": "Stability-AI/stable-fast-3d",
     "category": "3D",
-    "stars": 2062,
+    "stars": 2064,
     "language": "Python",
     "license": "Custom",
     "updatedAt": "2025-01-22T14:55:42Z",
@@ -308,7 +308,7 @@
   {
     "repo": "threestudio-project/threestudio",
     "category": "3D",
-    "stars": 7072,
+    "stars": 7070,
     "language": "Jupyter Notebook",
     "license": "Apache-2.0",
     "updatedAt": "2024-12-16T06:11:15Z",
@@ -325,10 +325,10 @@
   {
     "repo": "nexu-io/open-design",
     "category": "Design",
-    "stars": 113580,
+    "stars": 113681,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "updatedAt": "2026-12-26T09:51:16Z",
+    "updatedAt": "2026-12-27T05:29:08Z",
     "url": "https://github.com/nexu-io/open-design",
     "homepage": "https://open-design.ai",
     "descriptionZh": "本地优先的 AI 设计工作台，可让编码智能体输出网页、幻灯片、图像和视频。",
@@ -342,7 +342,7 @@
   {
     "repo": "excalidraw/excalidraw",
     "category": "Design",
-    "stars": 138094,
+    "stars": 138166,
     "language": "TypeScript",
     "license": "MIT",
     "updatedAt": "2026-12-25T14:16:22Z",
@@ -359,10 +359,10 @@
   {
     "repo": "penpot/penpot",
     "category": "Design",
-    "stars": 63778,
+    "stars": 63811,
     "language": "Clojure",
     "license": "MPL-2.0",
-    "updatedAt": "2026-12-26T08:53:04Z",
+    "updatedAt": "2026-12-27T08:54:20Z",
     "url": "https://github.com/penpot/penpot",
     "homepage": "https://penpot.app",
     "descriptionZh": "面向产品团队的开源设计与原型平台，支持自托管和多人协作。",
@@ -376,7 +376,7 @@
   {
     "repo": "tldraw/tldraw",
     "category": "Design",
-    "stars": 51966,
+    "stars": 51974,
     "language": "TypeScript",
     "license": "Custom",
     "updatedAt": "2026-12-23T17:44:26Z",
@@ -393,7 +393,7 @@
   {
     "repo": "f/prompts.chat",
     "category": "Prompt",
-    "stars": 181556,
+    "stars": 181646,
     "language": "MDX",
     "license": "Custom",
     "updatedAt": "2026-12-24T07:09:33Z",
@@ -410,7 +410,7 @@
   {
     "repo": "dair-ai/Prompt-Engineering-Guide",
     "category": "Prompt",
-    "stars": 81018,
+    "stars": 81023,
     "language": "MDX",
     "license": "MIT",
     "updatedAt": "2026-03-11T20:09:13Z",
@@ -427,10 +427,10 @@
   {
     "repo": "promptfoo/promptfoo",
     "category": "Prompt",
-    "stars": 28887,
+    "stars": 28912,
     "language": "TypeScript",
     "license": "MIT",
-    "updatedAt": "2026-12-26T09:39:22Z",
+    "updatedAt": "2026-12-27T09:56:15Z",
     "url": "https://github.com/promptfoo/promptfoo",
     "homepage": "https://promptfoo.dev",
     "descriptionZh": "用测试集比较提示词、模型和智能体表现，并加入自动化评测。",
@@ -444,10 +444,10 @@
   {
     "repo": "langgenius/dify",
     "category": "Workflow",
-    "stars": 163728,
+    "stars": 163796,
     "language": "Python",
     "license": "Custom",
-    "updatedAt": "2026-12-26T09:32:50Z",
+    "updatedAt": "2026-12-27T05:01:58Z",
     "url": "https://github.com/langgenius/dify",
     "homepage": "https://dify.ai",
     "descriptionZh": "用于构建智能体、RAG 与模型工作流的协作平台，支持云端和自托管。",
@@ -461,7 +461,7 @@
   {
     "repo": "FlowiseAI/Flowise",
     "category": "Workflow",
-    "stars": 55621,
+    "stars": 55628,
     "language": "TypeScript",
     "license": "Custom",
     "updatedAt": "2026-08-13T12:38:19Z",
@@ -478,10 +478,10 @@
   {
     "repo": "langflow-ai/langflow",
     "category": "Workflow",
-    "stars": 157511,
+    "stars": 157540,
     "language": "Python",
     "license": "MIT",
-    "updatedAt": "2026-12-26T08:41:38Z",
+    "updatedAt": "2026-12-27T00:23:53Z",
     "url": "https://github.com/langflow-ai/langflow",
     "homepage": "http://www.langflow.org",
     "descriptionZh": "拖拽式构建和部署 AI 智能体与工作流，组件生态丰富。",
